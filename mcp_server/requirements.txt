@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+requests # Assuming this is used by weather_api_tool, or remove if not
+asyncio
+httpx
+authlib
+python-jose
+python-multipart
+itsdangerous
+fastmcp>=2.0.0
+mcp>=1.5.0

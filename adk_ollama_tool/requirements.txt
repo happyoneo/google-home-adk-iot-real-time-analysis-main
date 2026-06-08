@@ -1,0 +1,9 @@
+google-genai 
+google-adk>=1.6.1
+litellm
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+tzdata
+paho-mqtt
